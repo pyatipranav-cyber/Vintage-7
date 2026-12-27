@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Vintage 7 staff</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+<main id="login" class="login">
+  <h1>Vintage 7 <span>staff</span></h1>
+  <form id="lf"><label>Password <input id="pw" type="password" autocomplete="current-password" required></label>
+  <p class="err" id="lerr" role="alert"></p><button class="go">Sign in</button></form>
+  <p>Showing this to someone? <button type="button" class="link" id="demo">Open the demo with sample bookings</button></p>
+</main>
+<div id="app" hidden>
+  <header><b>Vintage 7</b>
+    <nav role="tablist"><button data-t="book" aria-selected="true" role="tab">Bookings <i id="newn"></i></button><button data-t="menu" aria-selected="false" role="tab">Menu</button><button data-t="site" aria-selected="false" role="tab">Notice and events</button></nav>
+    <a href="/" target="_blank">View site</a><button class="link" id="out">Sign out</button></header>
+  <p class="warn" id="warn" hidden></p>
+  <section id="t-book">
+    <div class="bar"><label>Night of <input type="date" id="day"></label><button class="chip" id="alldays" aria-pressed="false">All upcoming</button><p id="sum"></p></div>
+    <div id="cards"></div>
+  </section>
+  <section id="t-menu" hidden>
+    <div class="bar"><label>Find a dish <input type="search" id="mq"></label><label class="ck"><input type="checkbox" id="onlycheck"> Only prices to confirm</label><button class="go save">Save menu changes</button></div>
+    <p>Switch a dish off when the kitchen runs out. It shows as "Finished tonight" on the site. Rows marked "confirm" had a price that was hard to read on the printed menu.</p>
+    <div id="mlist"></div>
+  </section>
+  <section id="t-site" hidden>
+    <label>Notice across the top of the site <input id="ban" maxlength="120" placeholder="Leave empty to hide it"></label>
+    <h2>Events</h2><div id="evs"></div>
+    <div class="bar"><button class="chip" id="addev">Add an event</button><button class="go save">Save notice and events</button></div>
+  </section>
+  <p id="toast" role="status"></p>
+</div>
+<script src="/menu.js"></script><script src="/admin.js"></script>
+</body></html>
